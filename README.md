@@ -15,3 +15,5 @@ Luau, C#, Unity, GDScript, Roblox Studio, Godot
 Showcases:
 
 ![grenade](grenade-ezgif.com-video-to-gif-converter.gif)
+
+![reticle](reticle-ezgif.com-video-to-gif-converter.gif)
