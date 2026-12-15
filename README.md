@@ -10,3 +10,8 @@ Luau, C#, Unity, GDScript, Roblox Studio, Godot
 - TikTok: @dravensaysno
 - Instagram: @dravensaysno
 - dravensaysno on everything </3
+
+
+Showcases:
+
+![grenade](grenade-ezgif.com-video-to-gif-converter.gif)
