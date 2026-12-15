@@ -5,8 +5,8 @@ I make systems, I attempt to finish games </3
 Luau, C#, Unity, GDScript, Roblox Studio, Godot
 
 ## Contact
-discord: @dravensaysno
-roblox: @framesunchanged
-tiktok: @dravensaysno
-instagram: @dravensaysno
-idfk, im dravensaysno
+- Discord: @dravensaysno
+- Roblox: @framesunchanged
+- TikTok: @dravensaysno
+- Instagram: @dravensaysno
+- dravensaysno on everything </3
