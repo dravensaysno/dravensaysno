@@ -20,5 +20,10 @@ Gun System Showcases:
 
 ![pistol inspect](funpistolinspect-ezgif.com-video-to-gif-converter.gif)
 
+![killastro](killastro-ezgif.com-video-to-gif-converter.gif)
+
+![1215](1215-ezgif.com-video-to-gif-converter.gif)
+
+![grenade third person](grenadethird-ezgif.com-video-to-gif-converter.gif)
 --------------------------------------------------------------------
 
