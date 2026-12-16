@@ -3,7 +3,7 @@
 # ive made so much prevously, but due to termination bans, i have lost everything.
 
 I make systems, I attempt to finish games </3
-## What I use (MAINLY STUDIO)
+## What I use (MAINLY STUDIO): 
 Luau, C#, Unity, GDScript, Roblox Studio, Godot
 -----------------------------------------------------
 ## Contact
