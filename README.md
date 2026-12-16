@@ -1,10 +1,13 @@
 # Hi, I'm dravensaysno (on all platforms but roblox)
-
+-----------------------------------------------------
 I make systems, I attempt to finish games </3
 ## What I use (MAINLY STUDIO)
 Luau, C#, Unity, GDScript, Roblox Studio, Godot
-
+-----------------------------------------------------
 ## Contact
+
+PLEASE JOIN PLAESE: [@dravensaysno](https://discord.gg/VZdy4eqFkS)
+
 - Discord: @dravensaysno
 - Roblox: @framesunchanged
 - TikTok: @dravensaysno
