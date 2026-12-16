@@ -6,7 +6,7 @@ Luau, C#, Unity, GDScript, Roblox Studio, Godot
 -----------------------------------------------------
 ## Contact
 
-PLEASE JOIN PLAESE: [@dravensaysno](https://discord.gg/VZdy4eqFkS)
+PLEASE JOIN PLAESE: [DISCORD SERVER](https://discord.gg/VZdy4eqFkS)
 
 - Discord: @dravensaysno
 - Roblox: @framesunchanged
