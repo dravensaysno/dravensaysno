@@ -1,5 +1,5 @@
 # Hi, I'm dravensaysno (on all platforms but roblox)
-
+## (if there isnt much here, make sure to check out my server and tiktok)
 # ive made so much prevously, but due to termination bans, i have lost everything ive created before 10/15/26.
 
 I make systems, I attempt to finish games </3
