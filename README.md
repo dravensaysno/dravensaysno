@@ -51,15 +51,13 @@ weapon framework developed in roblox studio.
 **pistol inspection**
 ![pistol inspect](assets/funpistolinspect-ezgif.com-video-to-gif-converter.gif)
 
-**kill showcase**
+**short clip**
 ![killastro](assets/killastro-ezgif.com-video-to-gif-converter.gif)
 
-**weapon showcase**
+**grenade**
 ![1215](assets/1215-ezgif.com-video-to-gif-converter.gif)
 
-**third-person grenade**
+**grenade2**
 ![grenade third person](assets/grenadethird-ezgif.com-video-to-gif-converter.gif)
 
 ---
-
-*dravensaysno on everything </3*
