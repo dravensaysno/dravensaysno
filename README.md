@@ -62,16 +62,14 @@ weapon framework developed in roblox studio.
 
 ---
 
----
-
 ## Global Illumination
 
 experiments with real-time global illumination in roblox studio. (optimized)
 
-**GI showcase**
+### GI showcase
 
-![global illumination](assets/Global%20Illumintation%20Photos/GI.png)
+![global illumination](assets/GI.png)
 
-![global illumination 2](assets/Global%20Illumintation%20Photos/GI2.png)
+![global illumination 2](assets/GI2.png)
 
 
