@@ -1,34 +1,65 @@
-# Hi, I'm dravensaysno (on all platforms but roblox)
-## (if there isnt much here, make sure to check out my server and tiktok)
-# ive made so much prevously, but due to termination bans, i have lost everything ive created before 10/15/26.
+# hi, i'm dravensaysno.
 
-I make systems, I attempt to finish games </3
-## What I use (MAINLY STUDIO): 
-Luau, C#, Unity, GDScript, Roblox Studio, Godot
------------------------------------------------------
-## Contact
+*(dravensaysno on practically every platform except roblox (@framesunchanged))*
 
-PLEASE JOIN PLAESE: [DISCORD SERVER](https://discord.gg/VZdy4eqFkS)
+if there's not much here, check out my discord server and tiktok!
 
-- Discord: @dravensaysno
-- Roblox: @framesunchanged
-- TikTok: @dravensaysno
-- Instagram: @dravensaysno
-- dravensaysno on everything </3
+i've made a lot of things throughout my development journey, but unfortunately, due to account termination, i've lost everything created before 10/15/26.
 
+**i make systems. i attempt to finish games.** </3
 
-Gun System Showcases (PoopFramework):
---------------------------------------------------------------------
-![grenade](grenade-ezgif.com-video-to-gif-converter.gif)
+---
 
-![reticle](reticle-ezgif.com-video-to-gif-converter.gif)
+## what i use
 
-![pistol inspect](funpistolinspect-ezgif.com-video-to-gif-converter.gif)
+**primarily roblox studio**
 
-![killastro](killastro-ezgif.com-video-to-gif-converter.gif)
+- luau
+- roblox studio
+- c#
+- unity
+- gdscript
+- godot
 
-![1215](1215-ezgif.com-video-to-gif-converter.gif)
+---
 
-![grenade third person](grenadethird-ezgif.com-video-to-gif-converter.gif)
---------------------------------------------------------------------
+## contact
 
+**PLEASE JOIN PLEASE:** [discord server](https://discord.gg/VZdy4eqFkS)
+
+- discord: @dravensaysno
+- roblox: @framesunchanged
+- tiktok: @dravensaysno
+- instagram: @dravensaysno
+
+---
+
+## featured work
+
+### poopframework | gun system
+
+weapon framework developed in roblox studio.
+
+**showcases**
+
+**grenade**
+![grenade](assets/grenade-ezgif.com-video-to-gif-converter.gif)
+
+**reticle**
+![reticle](assets/reticle-ezgif.com-video-to-gif-converter.gif)
+
+**pistol inspection**
+![pistol inspect](assets/funpistolinspect-ezgif.com-video-to-gif-converter.gif)
+
+**kill showcase**
+![killastro](assets/killastro-ezgif.com-video-to-gif-converter.gif)
+
+**weapon showcase**
+![1215](assets/1215-ezgif.com-video-to-gif-converter.gif)
+
+**third-person grenade**
+![grenade third person](assets/grenadethird-ezgif.com-video-to-gif-converter.gif)
+
+---
+
+*dravensaysno on everything </3*
