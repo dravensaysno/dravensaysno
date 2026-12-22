@@ -27,7 +27,8 @@ i've made a lot of things throughout my development journey, but unfortunately, 
 
 **PLEASE JOIN PLEASE:** [discord server](https://discord.gg/VZdy4eqFkS)
 
-- [discord](https://discord.gg/VZdy4eqFkS): @dravensaysno
+- [discord profile](https://discord.com/users/934480380965314612): @dravensaysno
+- [discord server](https://discord.gg/VZdy4eqFkS)
 - [roblox](https://www.roblox.com/users/11815753185/profile): @framesunchanged
 - [tiktok](https://www.tiktok.com/@dravensaysno): @dravensaysno
 
